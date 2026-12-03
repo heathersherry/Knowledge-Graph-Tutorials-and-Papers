@@ -113,3 +113,7 @@ You may refer to this collection for more details: [[Github](https://github.com/
 10. LATEX Code Search [[Link](https://www.latex4technics.com/codesearch)]
 
 I have listed more tools/benchmarks/APIs/demos in each sub-page of different topics in this repo. Feel free to check!
+
+## VeritasGraph
+
+- [VeritasGraph](https://github.com/bibinprathap/VeritasGraph) - Governed, on-prem GraphRAG and knowledge-graph framework for ontology-guided extraction, source attribution, citation-aware answers, abstention, answer receipts, MCP tools, and read-only structured-data access. MIT licensed; local MCP install: `uvx veritasgraph-mcp`. [Documentation](https://bibinprathap.github.io/VeritasGraph/).
