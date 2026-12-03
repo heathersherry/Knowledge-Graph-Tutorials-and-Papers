@@ -111,9 +111,6 @@ You may refer to this collection for more details: [[Github](https://github.com/
 8. Grakn KGLIB (Knowledge Graph Library) [[GitHub](https://github.com/graknlabs/kglib)]
 9. SPARQL server on Freebase [[GitHub](https://github.com/xwhan/Freebase-SPARQL-server-on-AWS)] [[About VOS](http://vos.openlinksw.com/owiki/wiki/VOS)]
 10. LATEX Code Search [[Link](https://www.latex4technics.com/codesearch)]
+11. [VeritasGraph](https://github.com/bibinprathap/VeritasGraph) - Governed, on-prem GraphRAG and knowledge-graph framework for ontology-guided extraction, source attribution, citation-aware answers, abstention, answer receipts, MCP tools, and read-only structured-data access. [Documentation](https://bibinprathap.github.io/VeritasGraph/).
 
 I have listed more tools/benchmarks/APIs/demos in each sub-page of different topics in this repo. Feel free to check!
-
-## VeritasGraph
-
-- [VeritasGraph](https://github.com/bibinprathap/VeritasGraph) - Governed, on-prem GraphRAG and knowledge-graph framework for ontology-guided extraction, source attribution, citation-aware answers, abstention, answer receipts, MCP tools, and read-only structured-data access. MIT licensed; local MCP install: `uvx veritasgraph-mcp`. [Documentation](https://bibinprathap.github.io/VeritasGraph/).
