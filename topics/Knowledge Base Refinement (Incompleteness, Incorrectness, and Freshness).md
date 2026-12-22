@@ -76,6 +76,8 @@ __General Papers__
 52. How Expressive are Knowledge Graph Foundation Models? (ICML 2025) [[Paper](https://icml.cc/virtual/2025/poster/44147)]
 53. Stability and Generalization Capability of Subgraph Reasoning Models for Inductive Knowledge Graph Completion (ICML 2025) [[Paper](https://icml.cc/virtual/2025/poster/45513)]
 54. KICGPTv2: Large Language Model With Knowledge in Context for Knowledge Graph Completion (TKDE 2026) [[Paper](https://ieeexplore.ieee.org/abstract/document/11450512)] 🔥🌟
+55. Improving Graph Embeddings in Machine Learning Using Knowledge Completion with Validation in a Case Study on COVID-19 Spread (ICKG 2025) [[Paper](https://arxiv.org/abs/2511.12071)]
+> * Adds a knowledge completion step (decay-based transitive relationships) before generating GraphSAGE/Node2Vec embeddings and measures how it changes the embedding space.
 
 __Link Prediction__
 1. HyperFM: Fact-Centric Multimodal Fusion for Link Prediction over Hyper-Relational Knowledge Graphs (ACL 2025)
