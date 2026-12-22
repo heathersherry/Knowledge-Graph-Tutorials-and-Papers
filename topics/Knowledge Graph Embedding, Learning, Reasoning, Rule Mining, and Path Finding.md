@@ -212,6 +212,8 @@ __Rule Mining or Path Finding in KGs with LLM__ 🔥
 
 ### 📝 KG Embedding-based Node Classification
 1. LLM-Guided Explanation Generation for Knowledge Graph Embedding-Based Node Classification (ACLARR 2025 - Openreview) [[Paper](https://openreview.net/forum?id=vSucHYb4oh)]
+2. Bi-view Embedding Fusion: A Hybrid Learning Approach for Knowledge Graph's Nodes Classification Addressing Problems with Limited Data (IJCKG 2025) [[Paper](https://arxiv.org/abs/2511.13044)]
+> * Fuses Node2Vec structural embeddings with GraphSAGE embeddings enriched by centrality features, for node classification on KGs with poor node features.
 
 
 ### 📊 Benchmarks
